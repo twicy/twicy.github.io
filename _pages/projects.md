@@ -5,8 +5,41 @@ permalink: /projects/index.html
 title: Projects
 ---
 
-### SGEMM + Two Minimum Value and Index Searching *2025.09 -- 2025.12*{: .when}
-{: #sgemm}
+<nav class="project-grid" aria-label="Jump to project">
+  <a class="project-card" href="#sgemm">
+    <span class="project-card-icon" aria-hidden="true"><img src="/assets/images/projects/icons/sgemm.svg" alt="" width="44" height="44"></span>
+    <span class="project-card-title">SGEMM &amp; Min</span>
+    <span class="project-card-tag">GPU · CUDA</span>
+  </a>
+  <a class="project-card" href="#cxl-live-migration">
+    <span class="project-card-icon" aria-hidden="true"><img src="/assets/images/projects/icons/cxl-live-migration.svg" alt="" width="44" height="44"></span>
+    <span class="project-card-title">CXL Migration</span>
+    <span class="project-card-tag">VM · Zero-Copy</span>
+  </a>
+  <a class="project-card" href="#ethernet-driver">
+    <span class="project-card-icon" aria-hidden="true"><img src="/assets/images/projects/icons/ethernet-driver.svg" alt="" width="44" height="44"></span>
+    <span class="project-card-title">NIC Driver</span>
+    <span class="project-card-tag">Linux · FPGA</span>
+  </a>
+  <a class="project-card" href="#openucx">
+    <span class="project-card-icon" aria-hidden="true"><img src="/assets/images/projects/icons/openucx.svg" alt="" width="44" height="44"></span>
+    <span class="project-card-title">OpenUCX</span>
+    <span class="project-card-tag">RDMA · EuroSys’26</span>
+  </a>
+  <a class="project-card" href="#cxl-memory-expansion">
+    <span class="project-card-icon" aria-hidden="true"><img src="/assets/images/projects/icons/cxl-memory-expansion.svg" alt="" width="44" height="44"></span>
+    <span class="project-card-title">CXL Memory</span>
+    <span class="project-card-tag">Tiered · FPGA</span>
+  </a>
+</nav>
+
+<h3 id="sgemm">
+  <span class="project-entry-icon" aria-hidden="true"><img src="/assets/images/projects/icons/sgemm.svg" alt="" width="34" height="34"></span>
+  <span class="project-heading-text">
+    <span class="when">2025.09 – 2025.12</span>
+    <span>SGEMM + Two Minimum Value and Index Searching</span>
+  </span>
+</h3>
 
 Stony Brook University, Coursework of [ESE 565: Parallel Processing Architectures](http://www.ece.stonybrook.edu/~midor/ESE565/index.html) Fall 2025, Advisor: [Prof. Mikhail Dorojevets](https://www.ece.stonybrook.edu/~midor/)
 
@@ -28,8 +61,13 @@ Stony Brook University, Coursework of [ESE 565: Parallel Processing Architecture
   ![The memory and thread hierarchies in the CUDA programming model.](/assets/images/projects/gpu-arch.png)
   Image source: [Strassen's Algorithm Reloaded on GPUs](https://dl.acm.org/doi/10.1145/3372419)
 
-### CXL-based VM Live Migration *2025.04 -- 2025.06*{: .when}
-{: #cxl-live-migration}
+<h3 id="cxl-live-migration">
+  <span class="project-entry-icon" aria-hidden="true"><img src="/assets/images/projects/icons/cxl-live-migration.svg" alt="" width="34" height="34"></span>
+  <span class="project-heading-text">
+    <span class="when">2025.04 – 2025.06</span>
+    <span>CXL-based VM Live Migration</span>
+  </span>
+</h3>
 
 Stony Brook University, Advisor: [Prof. Erez Zadok](https://www3.cs.stonybrook.edu/~ezk/), [Dr. Tyler Estro](https://www.fsl.cs.stonybrook.edu/~tyler/), [Dr. Daniel Berger](https://www.microsoft.com/en-us/research/people/daberg/), [Prof. Michael Ferdman](https://compas.cs.stonybrook.edu/~mferdman/), [Prof. Geoff Kuenning](https://scholar.google.com/citations?user=wVjW_1MAAAAJ&hl=en)
 
@@ -44,8 +82,13 @@ Stony Brook University, Advisor: [Prof. Erez Zadok](https://www3.cs.stonybrook.e
   ![CXL2.0 Memory Pooling](/assets/images/projects/cxl2.0-memory-pool.png)
   Image source: [Compute Express Link™ 2.0 Specification: Memory Pooling](https://computeexpresslink.org/wp-content/uploads/2023/12/CXL-2.0-Memory-Pooling.pdf)
 
-### Ethernet Network Driver Development for AMD AXI FPGA *2024.10 -- 2025.03*{: .when}
-{: #ethernet-driver}
+<h3 id="ethernet-driver">
+  <span class="project-entry-icon" aria-hidden="true"><img src="/assets/images/projects/icons/ethernet-driver.svg" alt="" width="34" height="34"></span>
+  <span class="project-heading-text">
+    <span class="when">2024.10 – 2025.03</span>
+    <span>Ethernet Network Driver Development for AMD AXI FPGA</span>
+  </span>
+</h3>
 
 Stony Brook University, Advisor: [Prof. Michael Ferdman](https://compas.cs.stonybrook.edu/~mferdman/)
 
@@ -63,8 +106,13 @@ Stony Brook University, Advisor: [Prof. Michael Ferdman](https://compas.cs.stony
 
   ![Instructor comment](/assets/images/projects/nic-instructor-comment.jpg)
 
-### RDMA communication middleware (OpenUCX) optimization *2023.10 -- 2024.05*{: .when}
-{: #openucx}
+<h3 id="openucx">
+  <span class="project-entry-icon" aria-hidden="true"><img src="/assets/images/projects/icons/openucx.svg" alt="" width="34" height="34"></span>
+  <span class="project-heading-text">
+    <span class="when">2023.10 – 2024.05</span>
+    <span>RDMA communication middleware (OpenUCX) optimization</span>
+  </span>
+</h3>
 
 Huawei Technologies Co., Ltd, Advisor: [Dr. Yunfei Du](https://scholar.google.com/citations?user=6vf_uwYAAAAJ&hl=en&oi=ao), Tuo Fang, [Dr. Yuxin Ren](https://orcid.org/0000-0003-2678-9225), [Prof. Guyue (Grace) Liu](https://scholar.google.com/citations?user=9NPX8KMAAAAJ)
 
@@ -77,8 +125,13 @@ Huawei Technologies Co., Ltd, Advisor: [Dr. Yunfei Du](https://scholar.google.co
 
   ![OpenUcx Layout](/assets/images/projects/openucx-layout.jpg)
 
-### Memory node expansion utilizing FPGA-based CXL 1.1 devices *2023.04 -- 2023.12*{: .when}
-{: #cxl-memory-expansion}
+<h3 id="cxl-memory-expansion">
+  <span class="project-entry-icon" aria-hidden="true"><img src="/assets/images/projects/icons/cxl-memory-expansion.svg" alt="" width="34" height="34"></span>
+  <span class="project-heading-text">
+    <span class="when">2023.04 – 2023.12</span>
+    <span>Memory node expansion utilizing FPGA-based CXL 1.1 devices</span>
+  </span>
+</h3>
 
 - **Background**: To meet the need for more memory from HPC and database applications, our lab researched into tiered memory systems, where ideally we exploit a fast DRAM tier for performance and a slow SSD/NVM tier for capacity.
 - However such systems need tuning and clever data placement strategies to avoid severe application performance penalty. [etmem](https://github.com/openeuler-mirror/etmem), is Huawei's tiered memory system manager. It takes a traditional approach of **access bit checking and watermark comparison** to determine the temperature of a page.

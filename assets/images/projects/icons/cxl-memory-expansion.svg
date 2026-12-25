@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="dram-grad" x1="12" y1="11" x2="52" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="cxl1-grad" x1="8" y1="38" x2="56" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <!-- Fast DRAM tier (top) -->
+  <rect x="13" y="11" width="38" height="14" rx="3.5" fill="url(#dram-grad)" stroke="#1e3a8a" stroke-width="1.8"/>
+  <rect x="18" y="15.5" width="7" height="5" rx="1.2" fill="#ffffff"/>
+  <rect x="28.5" y="15.5" width="7" height="5" rx="1.2" fill="#ffffff"/>
+  <rect x="39" y="15.5" width="7" height="5" rx="1.2" fill="#dbeafe"/>
+
+  <!-- Bidirectional CXL.mem promotion/demotion arrows -->
+  <line x1="25" y1="37" x2="25" y2="26.5" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M21.8 29.5 L25 26 L28.2 29.5" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <line x1="39" y1="26.5" x2="39" y2="37" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.8 34 L39 37.5 L42.2 34" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Expanded CXL 1.1 FPGA memory tier (bottom, wider capacity) -->
+  <rect x="7" y="38.5" width="50" height="15" rx="3.5" fill="url(#cxl1-grad)" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="12.5" y="43.5" width="7" height="5" rx="1.2" fill="#2563eb"/>
+  <rect x="22.5" y="43.5" width="7" height="5" rx="1.2" fill="#ffffff"/>
+  <rect x="32.5" y="43.5" width="7" height="5" rx="1.2" fill="#60a5fa"/>
+  <rect x="42.5" y="43.5" width="9" height="5" rx="1.2" fill="#ffffff" fill-opacity="0.9"/>
+</svg>
