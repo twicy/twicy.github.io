@@ -272,7 +272,7 @@ How much longer the average flow takes than with IRN without PFC (no congestion 
 
 - **The naive way** buffers out-of-order packets on the NIC until the gap fills: up to 110 packets of 1 KB per QP, or 110 MB for a thousand QPs. Far more than a RoCE NIC's memory.
 - **IRN's way** writes each packet straight to its final address in application memory, and records its arrival in a bitmap sized to the BDP cap: **2 bits per packet instead of 1 KB**.
-- ConnectX-5 NICs already placed packets out of order, for adaptive routing, but only for Writes and Reads. IRN extends this to every operation, by solving four problems:
+- ConnectX-5 NICs already placed packets out of order, for [adaptive routing](/blogs/adaptive-routing.html), but only for Writes and Reads. IRN extends this to every operation, by solving four problems:
 
 | Problem | Example | IRN's fix |
 |---|---|---|

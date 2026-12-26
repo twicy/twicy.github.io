@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="820" height="340" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold" fill="#212529">ECMP: four line-rate flows hashed onto four uplinks</text>
+<text x="20" y="44" font-size="11" fill="#495057">Every switch hashes the 5-tuple, so each flow keeps one path. In this draw, B and C both hash to S2, and S1 carries nothing.</text>
+
+<!-- senders -->
+<g font-size="12" font-weight="bold" text-anchor="middle">
+<rect x="24" y="100" width="30" height="22" rx="4" fill="#e7f5ff" stroke="#1971c2"/><text x="39" y="115" fill="#1971c2">A</text>
+<rect x="24" y="140" width="30" height="22" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="39" y="155" fill="#e8590c">B</text>
+<rect x="24" y="180" width="30" height="22" rx="4" fill="#f3f0ff" stroke="#7048e8"/><text x="39" y="195" fill="#7048e8">C</text>
+<rect x="24" y="220" width="30" height="22" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="39" y="235" fill="#2f9e44">D</text>
+</g>
+<text x="39" y="262" font-size="10" fill="#868e96" text-anchor="middle">senders</text>
+
+<!-- sender to L0 -->
+<line x1="54" y1="111" x2="80" y2="111" stroke="#1971c2" stroke-width="3"/>
+<line x1="54" y1="151" x2="80" y2="151" stroke="#e8590c" stroke-width="3"/>
+<line x1="54" y1="191" x2="80" y2="191" stroke="#7048e8" stroke-width="3"/>
+<line x1="54" y1="231" x2="80" y2="231" stroke="#2f9e44" stroke-width="3"/>
+
+<!-- L0 -->
+<rect x="80" y="90" width="50" height="160" rx="5" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="105" y="176" font-size="13" font-weight="bold" fill="#212529" text-anchor="middle">L0</text>
+
+<!-- uplinks L0 to spines -->
+<line x1="130" y1="110" x2="220" y2="90" stroke="#1971c2" stroke-width="3"/>
+<line x1="130" y1="150" x2="220" y2="140" stroke="#adb5bd" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="130" y1="187.5" x2="220" y2="187.5" stroke="#e8590c" stroke-width="3"/>
+<line x1="130" y1="192.5" x2="220" y2="192.5" stroke="#7048e8" stroke-width="3"/>
+<line x1="130" y1="230" x2="220" y2="240" stroke="#2f9e44" stroke-width="3"/>
+<text x="175" y="92" font-size="10" fill="#1971c2" text-anchor="middle">A</text>
+<text x="175" y="137" font-size="10" fill="#868e96" text-anchor="middle">idle</text>
+<text x="175" y="180" font-size="10" fill="#c92a2a" font-weight="bold" text-anchor="middle">B + C</text>
+<text x="175" y="250" font-size="10" fill="#2f9e44" text-anchor="middle">D</text>
+
+<!-- spines -->
+<g font-size="12" font-weight="bold" text-anchor="middle" fill="#212529">
+<rect x="220" y="76" width="60" height="28" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="250" y="95">S0</text>
+<rect x="220" y="126" width="60" height="28" rx="4" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4 3"/><text x="250" y="145" fill="#868e96">S1</text>
+<rect x="220" y="176" width="60" height="28" rx="4" fill="#fff5f5" stroke="#c92a2a" stroke-width="1.5"/><text x="250" y="195" fill="#c92a2a">S2</text>
+<rect x="220" y="226" width="60" height="28" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="250" y="245">S3</text>
+</g>
+
+<!-- spines to L1 -->
+<line x1="280" y1="90" x2="370" y2="110" stroke="#1971c2" stroke-width="3"/>
+<line x1="280" y1="140" x2="370" y2="150" stroke="#adb5bd" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="280" y1="187.5" x2="370" y2="187.5" stroke="#e8590c" stroke-width="3"/>
+<line x1="280" y1="192.5" x2="370" y2="192.5" stroke="#7048e8" stroke-width="3"/>
+<line x1="280" y1="240" x2="370" y2="230" stroke="#2f9e44" stroke-width="3"/>
+
+<!-- L1 -->
+<rect x="370" y="90" width="50" height="160" rx="5" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="395" y="176" font-size="13" font-weight="bold" fill="#212529" text-anchor="middle">L1</text>
+<text x="395" y="268" font-size="10" fill="#868e96" text-anchor="middle">to receivers</text>
+
+<text x="20" y="296" font-size="12" fill="#212529">This draw: <tspan font-weight="bold">3 of 4 uplinks busy</tspan>, so 75% of the bisection; B and C get half a link each.</text>
+<text x="20" y="314" font-size="11" fill="#495057">A collective waits for its slowest flow: with equal shares of data, this step takes twice as long as it would on an even split.</text>
+
+<!-- right: table -->
+<line x1="452" y1="70" x2="452" y2="270" stroke="#e9ecef" stroke-width="1"/>
+<text x="472" y="80" font-size="12" font-weight="bold" fill="#212529">n flows, n uplinks, uniform hash</text>
+<text x="472" y="96" font-size="10" fill="#868e96">my calculation</text>
+<g font-size="11" fill="#495057" font-weight="bold">
+<text x="490" y="122" text-anchor="middle">n</text>
+<text x="590" y="122" text-anchor="middle">no collision</text>
+<text x="720" y="122" text-anchor="middle">uplinks used (expected)</text>
+</g>
+<line x1="472" y1="130" x2="800" y2="130" stroke="#adb5bd" stroke-width="1"/>
+<g font-size="12" fill="#212529" text-anchor="middle">
+<text x="490" y="150">2</text><text x="590" y="150">50%</text><text x="720" y="150">75.0%</text>
+<text x="490" y="172">4</text><text x="590" y="172">9.4%</text><text x="720" y="172">68.4%</text>
+<text x="490" y="194" font-weight="bold">8</text><text x="590" y="194" font-weight="bold">0.24%</text><text x="720" y="194" font-weight="bold">65.6%</text>
+<text x="490" y="216">16</text><text x="590" y="216">0.0001%</text><text x="720" y="216">64.4%</text>
+<text x="490" y="238">∞</text><text x="590" y="238">0</text><text x="720" y="238">63.2% (1 − 1/e)</text>
+</g>
+<line x1="472" y1="248" x2="800" y2="248" stroke="#e9ecef" stroke-width="1"/>
+<text x="472" y="266" font-size="11" fill="#495057">P(no collision) = n! / nⁿ</text>
+<text x="640" y="266" font-size="11" fill="#495057">E[share used] = 1 − (1 − 1/n)ⁿ</text>
+</svg>

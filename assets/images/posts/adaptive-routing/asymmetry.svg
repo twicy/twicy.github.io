@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="820" height="340" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold" fill="#212529">Asymmetry: L0 sends 100 Gb/s of TCP to L1, and S1 → L1 has lost half its capacity</text>
+<text x="20" y="44" font-size="11" fill="#495057">Links are 80 Gb/s (2 × 40) except S1 → L1, down to 40. Numbers on links are Gb/s carried. Example from CONGA's Figure 2.</text>
+
+<!-- Panel template: ox = 20, 290, 560 -->
+<g id="p1">
+<text x="150" y="76" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">Static ECMP</text>
+<line x1="70" y1="163" x2="130" y2="110" stroke="#1971c2" stroke-width="3"/>
+<line x1="170" y1="110" x2="230" y2="163" stroke="#1971c2" stroke-width="3"/>
+<line x1="70" y1="177" x2="130" y2="230" stroke="#1971c2" stroke-width="3"/>
+<line x1="170" y1="230" x2="230" y2="177" stroke="#c92a2a" stroke-width="3" stroke-dasharray="6 3"/>
+<rect x="30" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="50" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L0</text>
+<rect x="130" y="90" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="150" y="110" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S0</text>
+<rect x="130" y="220" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="150" y="240" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S1</text>
+<rect x="230" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="250" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L1</text>
+<g font-size="12" font-weight="bold" text-anchor="middle">
+<text x="88" y="128" fill="#1971c2">50</text><text x="212" y="128" fill="#1971c2">50</text>
+<text x="86" y="222" fill="#1971c2">50</text><text x="214" y="222" fill="#c92a2a">40</text>
+</g>
+<text x="214" y="236" font-size="9" fill="#c92a2a" text-anchor="middle">full</text>
+<text x="150" y="278" font-size="14" font-weight="bold" fill="#212529" text-anchor="middle">90 Gb/s</text>
+<g font-size="10.5" fill="#495057" text-anchor="middle">
+<text x="150" y="296">Splits flows 50/50 by hash. The lower</text>
+<text x="150" y="310">half is capped at 40 by S1 → L1.</text>
+</g>
+</g>
+
+<g id="p2">
+<text x="420" y="76" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">Local congestion-aware</text>
+<line x1="340" y1="163" x2="400" y2="110" stroke="#1971c2" stroke-width="3"/>
+<line x1="440" y1="110" x2="500" y2="163" stroke="#1971c2" stroke-width="3"/>
+<line x1="340" y1="177" x2="400" y2="230" stroke="#1971c2" stroke-width="3"/>
+<line x1="440" y1="230" x2="500" y2="177" stroke="#c92a2a" stroke-width="3" stroke-dasharray="6 3"/>
+<rect x="300" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="320" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L0</text>
+<rect x="400" y="90" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="420" y="110" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S0</text>
+<rect x="400" y="220" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="420" y="240" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S1</text>
+<rect x="500" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="520" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L1</text>
+<g font-size="12" font-weight="bold" text-anchor="middle">
+<text x="358" y="128" fill="#1971c2">40</text><text x="482" y="128" fill="#1971c2">40</text>
+<text x="356" y="222" fill="#1971c2">40</text><text x="484" y="222" fill="#c92a2a">40</text>
+</g>
+<text x="484" y="236" font-size="9" fill="#c92a2a" text-anchor="middle">full</text>
+<text x="356" y="236" font-size="9" fill="#495057" text-anchor="middle">more flows</text>
+<text x="420" y="278" font-size="14" font-weight="bold" fill="#c92a2a" text-anchor="middle">80 Gb/s</text>
+<g font-size="10.5" fill="#495057" text-anchor="middle">
+<text x="420" y="296">TCP slows the lower flows, so L0 → S1 looks</text>
+<text x="420" y="310">underused. L0 moves flows down until the</text>
+<text x="420" y="324">upper path carries only 40 too: worse than ECMP.</text>
+</g>
+</g>
+
+<g id="p3">
+<text x="690" y="76" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">Global congestion-aware (CONGA)</text>
+<line x1="610" y1="163" x2="670" y2="110" stroke="#1971c2" stroke-width="3"/>
+<line x1="710" y1="110" x2="770" y2="163" stroke="#1971c2" stroke-width="3"/>
+<line x1="610" y1="177" x2="670" y2="230" stroke="#1971c2" stroke-width="3"/>
+<line x1="710" y1="230" x2="770" y2="177" stroke="#c92a2a" stroke-width="3" stroke-dasharray="6 3"/>
+<rect x="570" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="590" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L0</text>
+<rect x="670" y="90" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="690" y="110" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S0</text>
+<rect x="670" y="220" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="690" y="240" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">S1</text>
+<rect x="770" y="155" width="40" height="30" rx="4" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/><text x="790" y="175" font-size="12" font-weight="bold" fill="#212529" text-anchor="middle">L1</text>
+<g font-size="12" font-weight="bold" text-anchor="middle">
+<text x="628" y="128" fill="#1971c2">60</text><text x="752" y="128" fill="#1971c2">60</text>
+<text x="626" y="222" fill="#1971c2">40</text><text x="754" y="222" fill="#c92a2a">40</text>
+</g>
+<text x="754" y="236" font-size="9" fill="#c92a2a" text-anchor="middle">full</text>
+<text x="690" y="278" font-size="14" font-weight="bold" fill="#2f9e44" text-anchor="middle">100 Gb/s</text>
+<g font-size="10.5" fill="#495057" text-anchor="middle">
+<text x="690" y="296">L1's feedback says the lower path is full</text>
+<text x="690" y="310">downstream, so L0 sends the rest via S0.</text>
+</g>
+</g>
+</svg>

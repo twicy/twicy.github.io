@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="820" height="340" fill="#ffffff"/>
+<text x="20" y="24" font-size="14" font-weight="bold" fill="#212529">Flowlets: a burst may change paths only after a long enough gap</text>
+<text x="20" y="44" font-size="11" fill="#495057">Burst 1 (packets 1–3) takes the slow path (delay d₂), burst 2 (packets 4–6) the fast one (delay d₁). Each line is a packet in flight.</text>
+<text x="40" y="70" font-size="12" font-weight="bold" fill="#2f9e44">(a) gap &gt; d₂ − d₁: burst 2 arrives after burst 1</text>
+<line x1="40" y1="112" x2="380" y2="112" stroke="#495057" stroke-width="1.5"/>
+<line x1="40" y1="232" x2="380" y2="232" stroke="#495057" stroke-width="1.5"/>
+<text x="380" y="106" font-size="10" fill="#868e96" text-anchor="end">sender</text>
+<text x="380" y="262" font-size="10" fill="#868e96" text-anchor="end">receiver</text>
+<line x1="60" y1="112" x2="210" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="60" cy="112" r="3" fill="#e8590c"/>
+<circle cx="210" cy="232" r="3.5" fill="#e8590c"/>
+<text x="60" y="104" font-size="10" fill="#e8590c" text-anchor="middle">1</text>
+<text x="210" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">1</text>
+<line x1="90" y1="112" x2="240" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="90" cy="112" r="3" fill="#e8590c"/>
+<circle cx="240" cy="232" r="3.5" fill="#e8590c"/>
+<text x="90" y="104" font-size="10" fill="#e8590c" text-anchor="middle">2</text>
+<text x="240" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="120" y1="112" x2="270" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="120" cy="112" r="3" fill="#e8590c"/>
+<circle cx="270" cy="232" r="3.5" fill="#e8590c"/>
+<text x="120" y="104" font-size="10" fill="#e8590c" text-anchor="middle">3</text>
+<text x="270" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">3</text>
+<line x1="250" y1="112" x2="300" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="250" cy="112" r="3" fill="#1971c2"/>
+<circle cx="300" cy="232" r="3.5" fill="#1971c2"/>
+<text x="250" y="104" font-size="10" fill="#1971c2" text-anchor="middle">4</text>
+<text x="300" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">4</text>
+<line x1="280" y1="112" x2="330" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="280" cy="112" r="3" fill="#1971c2"/>
+<circle cx="330" cy="232" r="3.5" fill="#1971c2"/>
+<text x="280" y="104" font-size="10" fill="#1971c2" text-anchor="middle">5</text>
+<text x="330" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">5</text>
+<line x1="310" y1="112" x2="360" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="310" cy="112" r="3" fill="#1971c2"/>
+<circle cx="360" cy="232" r="3.5" fill="#1971c2"/>
+<text x="310" y="104" font-size="10" fill="#1971c2" text-anchor="middle">6</text>
+<text x="360" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">6</text>
+<line x1="120" y1="88" x2="250" y2="88" stroke="#212529" stroke-width="1"/>
+<line x1="120" y1="84" x2="120" y2="92" stroke="#212529" stroke-width="1"/><line x1="250" y1="84" x2="250" y2="92" stroke="#212529" stroke-width="1"/>
+<text x="185" y="83" font-size="10" fill="#212529" text-anchor="middle">gap</text>
+<text x="40" y="284" font-size="11" fill="#212529">Arrival order: <tspan font-weight="bold">1 2 3 4 5 6</tspan> (in order)</text>
+<text x="450" y="70" font-size="12" font-weight="bold" fill="#c92a2a">(b) gap &lt; d₂ − d₁: burst 2 overtakes burst 1</text>
+<line x1="450" y1="112" x2="790" y2="112" stroke="#495057" stroke-width="1.5"/>
+<line x1="450" y1="232" x2="790" y2="232" stroke="#495057" stroke-width="1.5"/>
+<text x="790" y="106" font-size="10" fill="#868e96" text-anchor="end">sender</text>
+<text x="790" y="262" font-size="10" fill="#868e96" text-anchor="end">receiver</text>
+<line x1="470" y1="112" x2="620" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="470" cy="112" r="3" fill="#e8590c"/>
+<circle cx="620" cy="232" r="3.5" fill="#e8590c"/>
+<text x="470" y="104" font-size="10" fill="#e8590c" text-anchor="middle">1</text>
+<text x="620" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">1</text>
+<line x1="500" y1="112" x2="650" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="500" cy="112" r="3" fill="#e8590c"/>
+<circle cx="650" cy="232" r="3.5" fill="#e8590c"/>
+<text x="500" y="104" font-size="10" fill="#e8590c" text-anchor="middle">2</text>
+<text x="650" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="530" y1="112" x2="680" y2="232" stroke="#e8590c" stroke-width="2"/>
+<circle cx="530" cy="112" r="3" fill="#e8590c"/>
+<circle cx="680" cy="232" r="3.5" fill="#e8590c"/>
+<text x="530" y="104" font-size="10" fill="#e8590c" text-anchor="middle">3</text>
+<text x="680" y="247" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">3</text>
+<line x1="585" y1="112" x2="635" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="585" cy="112" r="3" fill="#1971c2"/>
+<circle cx="635" cy="232" r="3.5" fill="#1971c2"/>
+<text x="585" y="104" font-size="10" fill="#1971c2" text-anchor="middle">4</text>
+<text x="635" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">4</text>
+<line x1="615" y1="112" x2="665" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="615" cy="112" r="3" fill="#1971c2"/>
+<circle cx="665" cy="232" r="3.5" fill="#1971c2"/>
+<text x="615" y="104" font-size="10" fill="#1971c2" text-anchor="middle">5</text>
+<text x="665" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">5</text>
+<line x1="645" y1="112" x2="695" y2="232" stroke="#1971c2" stroke-width="2"/>
+<circle cx="645" cy="112" r="3" fill="#1971c2"/>
+<circle cx="695" cy="232" r="3.5" fill="#1971c2"/>
+<text x="645" y="104" font-size="10" fill="#1971c2" text-anchor="middle">6</text>
+<text x="695" y="247" font-size="11" fill="#1971c2" text-anchor="middle" font-weight="bold">6</text>
+<line x1="530" y1="88" x2="585" y2="88" stroke="#212529" stroke-width="1"/>
+<line x1="530" y1="84" x2="530" y2="92" stroke="#212529" stroke-width="1"/><line x1="585" y1="84" x2="585" y2="92" stroke="#212529" stroke-width="1"/>
+<text x="557" y="83" font-size="10" fill="#212529" text-anchor="middle">gap</text>
+<text x="450" y="284" font-size="11" fill="#212529">Arrival order: <tspan font-weight="bold">1 4 2 5 3 6</tspan> (reordered)</text>
+<line x1="20" y1="298" x2="800" y2="298" stroke="#e9ecef" stroke-width="1"/>
+<text x="20" y="316" font-size="11" fill="#212529">The rule (Flare, 2007): change paths only after an idle gap longer than the largest delay difference between the paths.</text>
+<text x="20" y="332" font-size="11" fill="#495057">CONGA's timeout is 500 µs; a strictly safe one in its testbed would be 13 ms (worst-case queueing), leaving almost no flowlets.</text>
+</svg>

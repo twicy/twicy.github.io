@@ -347,7 +347,7 @@ At 40 GbE, these were not enough:
 
 - ECMP pins each QP to one path, so long-lived, line-rate flows that collide stay collided.
 - AI training made this worse, with very low entropy in its 5-tuples. Meta hashes on the destination QP number too (Enhanced ECMP) and spreads each collective over more QPs, for up to 40% faster AllReduce; centralized traffic engineering adds another 5 to 10%.
-- The lossy transports spray packets across paths instead (section 7.2).
+- The lossy transports spray packets across paths instead (section 7.2). My [adaptive routing post](/blogs/adaptive-routing.html) covers the alternatives to ECMP.
 
 ### 5.3 Lossless is not low latency
 

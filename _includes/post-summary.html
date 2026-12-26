@@ -9,7 +9,11 @@
   <div class="summary-head">
     <svg class="summary-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.6 5.2 2.9 8.6 10.5 10.5-7.6 1.9-9.9 5.3-10.5 10.5C11.4 17.3 9.1 13.9 1.5 12 9.1 10.1 11.4 6.7 12 1.5z"/></svg>
     <span class="summary-label">AI Summary</span>
+    {%- if page.summary_by -%}
+    <span class="summary-by">by {{ page.summary_by }}</span>
+    {%- else -%}
     <span class="summary-by" title="Written by Claude (Anthropic) from the text of this post">by Claude</span>
+    {%- endif -%}
   </div>
   <p class="summary-text">{{ page.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
 </aside>
