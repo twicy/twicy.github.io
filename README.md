@@ -57,6 +57,14 @@ File names are lowercase with hyphens and no spaces; GitHub Pages is case-sensit
 - Math: `$...$` is inline, `$$...$$` on its own lines is a displayed equation (a blank line around it is not required). MathJax is only loaded on pages that contain math.
 - kramdown processes Markdown escapes inside `$...$` before MathJax sees it, so `\{`, `\}` and `\|` lose their backslash and `\\` becomes `\`. Use `\lbrace`, `\rbrace`, `\Vert`, or put the formula in `$$...$$` (kramdown leaves `$$` content untouched). A bare `#` is shown as a literal `#`.
 
+## License
+
+The website code is [MIT licensed](LICENSE). My original blog posts and
+illustrations have [separate terms](BLOG-LICENSE.md). You may redistribute
+them with credit to Yuchen Tang and the original post URL. This permission
+excludes using them to train machine learning models or build training
+datasets. Third-party material keeps its own terms.
+
 ## Credit
 
 The design is not original. Thanks to:

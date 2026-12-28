@@ -22,5 +22,11 @@ comments: true
 {{ content }}
 {%- endif %}
 {%- if page.collection == "posts" %}
+<p class="post-license">
+  You may share this post if you credit <strong>{{ site.owner.name }}</strong> and include
+  <a href="{{ page.url | absolute_url }}">{{ page.url | absolute_url }}</a>.
+  The <a rel="license" href="{{ '/blogs/license/' | relative_url }}">sharing terms</a>
+  exclude training machine learning models.
+</p>
 {% include post-nav.html %}
 {%- endif %}

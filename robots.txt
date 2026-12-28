@@ -1,0 +1,17 @@
+---
+layout: null
+sitemap: false
+---
+# Blog content and full-text feed. Ordinary search crawlers remain welcome.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: __usage_ai-training
+Disallow: /blogs/
+Disallow: /assets/images/posts/
+Disallow: /feed.xml
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

@@ -924,6 +924,14 @@ summary {
   font-family: var(--font-mono);
   font-size: 0.8em;
 }
+.post-license {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: #475569;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
 
 /* Paper Notes posts (_drafts/paper-notes-template.md): under each paper's title,
    the affiliations and links, then its tags as pills. */

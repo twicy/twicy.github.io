@@ -2,7 +2,9 @@ title: Yuchen Tang
 author: Yuchen Tang
 # Feed subtitle. Setting it here also keeps local builds from querying the GitHub API.
 description: Projects, publications and blog posts on systems, networking and GPU programming.
-# GitHub Pages sets `url` automatically (https://twicy.github.io).
+# Keep attribution links correct even when GitHub Pages metadata is unavailable.
+url: https://twicy.github.io
+baseurl: ""
 
 # Owner/author information, shown in the sidebar.
 # Optional keys: bio, scholar (full Google Scholar URL), orcid (iD), twitter (handle).
@@ -48,7 +50,7 @@ permalink: /:categories/:title
 
 plugins:
   - jekyll-feed    # /feed.xml (Atom) of the blog posts
-  - jekyll-sitemap # /sitemap.xml and /robots.txt
+  - jekyll-sitemap # /sitemap.xml (robots.txt has custom rules)
 
 defaults:
   - scope:

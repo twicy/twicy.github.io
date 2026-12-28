@@ -28,3 +28,5 @@ title: Blogs
 
 {%- endif -%}
 {%- endfor %}
+
+<p class="post-license">Want to share a post? See the <a rel="license" href="{{ '/blogs/license/' | relative_url }}">blog sharing terms</a>.</p>
