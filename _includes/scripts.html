@@ -9,3 +9,61 @@
     h.prepend(a);
   });
 </script>
+{% if page.class == "projects" %}
+<script>
+  // Without JS these are ordinary links to the sections below the grid.
+  const cards = Array.from(document.querySelectorAll('.project-card'));
+  const panels = document.querySelectorAll('.project-detail');
+  let preview;
+
+  function showProject(card) {
+    clearTimeout(preview);
+    cards.forEach(function (item) {
+      if (item === card) item.setAttribute('aria-current', 'location');
+      else item.removeAttribute('aria-current');
+    });
+    panels.forEach(function (panel) {
+      panel.hidden = panel.id !== card.hash.slice(1);
+    });
+  }
+
+  cards.forEach(function (card) {
+    // Scrolling can move a card under a stationary mouse. Only preview after
+    // the pointer moves and rests, so crossing the grid doesn't swap panels.
+    card.addEventListener('pointermove', function (event) {
+      if (event.pointerType !== 'mouse' || card.hasAttribute('aria-current')) return;
+      clearTimeout(preview);
+      preview = setTimeout(() => showProject(card), 120);
+    });
+    card.addEventListener('pointerleave', () => clearTimeout(preview));
+    card.addEventListener('focus', () => showProject(card));
+    card.addEventListener('click', () => showProject(card));
+  });
+
+  panels.forEach(function (panel) {
+    const back = document.createElement('a');
+    back.className = 'project-back';
+    back.href = '#project-list';
+    back.textContent = '↑ All projects';
+    panel.prepend(back);
+  });
+
+  function linkedProject() {
+    return cards.find(card => card.hash === location.hash);
+  }
+
+  showProject(linkedProject() || cards[0]);
+  window.addEventListener('hashchange', function () {
+    const linked = linkedProject();
+    if (linked) {
+      const panel = document.getElementById(linked.hash.slice(1));
+      // Back/forward navigation can target a section that was hidden during the jump.
+      const wasHidden = panel.hidden;
+      showProject(linked);
+      if (wasHidden) panel.scrollIntoView();
+    } else if (!location.hash) {
+      showProject(cards[0]);
+    }
+  });
+</script>
+{% endif %}
