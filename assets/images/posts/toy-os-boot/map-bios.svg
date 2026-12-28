@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="497" viewBox="0 0 760 497" role="img" aria-labelledby="title desc">
+  <title id="title">Before the BIOS loads the MBR — physical memory in Bochs</title>
+  <desc id="desc">The BIOS ROM occupies 0xf0000–0xfffff. VGA spans 0xa0000–0xbffff with color text at 0xb8000. The BIOS reserves 0x00000–0x004ff and 0x9fc00–0x9ffff for interrupt vectors and data. The RAM available for toy-os spans 0x00500–0x9fbff. The BIOS will load the MBR into that range.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 18px; }
+    .range, .addr { font-family: Consolas, "Liberation Mono", monospace; font-size: 19px; }
+    .range { text-anchor: end; }
+    .name { text-anchor: middle; font-weight: bold; }
+    .addr { font-weight: bold; }
+    .note { font-size: 17px; }
+  </style>
+  <rect width="760" height="497" rx="10" fill="#f5f8fc"/>
+  <g fill="#142e47">
+    <text x="18" y="29" style="font-size:21px;font-weight:bold">Before the BIOS loads the MBR</text>
+    <text x="742" y="29" text-anchor="end" style="font-size:15px" fill="#475e74">Bochs · physical addresses · not to scale</text>
+  </g>
+  <g fill="#142e47" transform="translate(0 -55)">
+    <g transform="translate(0 101)">
+      <text class="range" x="240" y="26">0xf0000–0xfffff</text>
+      <rect x="255" width="244" height="39" fill="#ede9fb"/>
+      <rect x="255" width="5" height="39" fill="#8671ca"/>
+      <text class="name" x="379" y="26" fill="#553e91">BIOS ROM</text>
+    </g>
+    <g transform="translate(0 141)">
+      <text class="range" x="240" y="25">0xc0000–0xeffff</text>
+      <rect x="255" width="244" height="37" fill="#e9edf3"/>
+      <rect x="255" width="5" height="37" fill="#9aaabc"/>
+      <text class="name" x="379" y="25" fill="#394e65">Reserved for ROMs</text>
+    </g>
+    <text class="note" fill="#394e65" x="535" y="165">Includes the video BIOS</text>
+    <g transform="translate(0 179)">
+      <text class="range" x="240" y="30">0xa0000–0xbffff</text>
+      <rect x="255" width="244" height="47" fill="#ffedcc"/>
+      <rect x="255" width="5" height="47" fill="#d98a1d"/>
+      <text class="name" x="379" y="30" fill="#86470a">VGA memory</text>
+    </g>
+    <g fill="#86470a">
+      <path d="M490 203h34" stroke="#86470a" stroke-width="1.5"/>
+      <circle cx="490" cy="203" r="3"/>
+      <text class="note" x="535" y="200">Top-left text cell at</text>
+      <text class="addr" x="535" y="220">0xb8000</text>
+    </g>
+    <g transform="translate(0 227)">
+      <text class="range" x="240" y="25">0x9fc00–0x9ffff</text>
+      <rect x="255" width="244" height="37" fill="#e9edf3"/>
+      <rect x="255" width="5" height="37" fill="#9aaabc"/>
+      <text class="name" x="379" y="25" fill="#394e65">Extended BIOS data</text>
+    </g>
+    <g transform="translate(0 265)">
+      <text class="range" x="240" y="105">0x00500–0x9fbff</text>
+      <rect x="255" width="244" height="197" fill="#dcf4eb"/>
+      <rect x="255" width="5" height="197" fill="#2eaa8b"/>
+      <text class="name" x="379" y="105" fill="#086455">Usable RAM</text>
+    </g>
+    <path d="M506 268h9v192h-9" stroke="#238b74" fill="none" stroke-width="1.6"/>
+    <text class="note" x="535" y="360" fill="#086455">Room for our code,</text>
+    <text class="note" x="535" y="382" fill="#086455">data and stack</text>
+    <g transform="translate(0 463)">
+      <text class="range" x="240" y="24">0x00400–0x004ff</text>
+      <rect x="255" width="244" height="35" fill="#e9edf3"/>
+      <rect x="255" width="5" height="35" fill="#9aaabc"/>
+      <text class="name" x="379" y="24" fill="#394e65">BIOS data area</text>
+    </g>
+    <g transform="translate(0 499)">
+      <text class="range" x="240" y="24">0x00000–0x003ff</text>
+      <rect x="255" width="244" height="35" fill="#e9edf3"/>
+      <rect x="255" width="5" height="35" fill="#9aaabc"/>
+      <text class="name" x="379" y="24" fill="#394e65">Interrupt vector table</text>
+    </g>
+  </g>
+</svg>

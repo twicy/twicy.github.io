@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 423" width="760" height="423" role="img" aria-labelledby="title desc">
+  <title id="title">Where does mov byte [gs:160], 'P' write?</title>
+  <desc id="desc">In [gs:160], GS holds selector 0x18. Its index is 3, TI is 0 for the GDT, and RPL is 0. The GDT starts at 0x903. Entry 3, VIDEO_DESC, is at 0x91b. The CPU adds 160 bytes to the segment base 0xb8000, giving linear address 0xb80a0 at the start of the second row.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 17px; text-anchor: middle; fill: #43586f; }
+    .num { font-family: Consolas, 'Liberation Mono', monospace; font-size: 18px; fill: #142e47; }
+    .selector { fill: #265fba; font-weight: bold; }
+    .offset { fill: #087664; font-weight: bold; }
+    .value { font-size: 22px; font-weight: bold; }
+  </style>
+  <rect width="760" height="423" rx="10" fill="#f5f8fc"/>
+  <g fill="#fff" stroke="#c3d0dd">
+    <rect x="18" y="72" width="462" height="86" rx="6"/>
+    <rect x="528" y="72" width="214" height="86" rx="6"/>
+    <rect x="154" y="210" width="334" height="195" rx="6"/>
+    <rect x="528" y="295" width="214" height="110" rx="6"/>
+  </g>
+  <path d="M154 366h334v33q0 6-6 6H160q-6 0-6-6Z" fill="#dceaff"/>
+  <path d="M18 115h462M158 115v43M337 115v43M154 249h334M154 288h334M154 327h334M154 366h334" stroke="#c3d0dd"/>
+  <g stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#265fba" d="M348 44v9H249v13m-6-7 6 7 6-7M88 159v23h103v22m-6-7 6 7 6-7M489 385h33m-7-6 7 6-7 6"/>
+    <path stroke="#087664" d="M403 44v9H635v13m-6-7 6 7 6-7M635 159v130m-6-7 6 7 6-7"/>
+  </g>
+
+  <text x="380" y="34" class="num" style="font-size:28px;font-weight:bold">[<tspan class="selector">gs</tspan>:<tspan class="offset">160</tspan>]</text>
+  <g aria-label="Segment selector">
+    <text x="249" y="101">Selector in GS = <tspan class="num selector value">0x18</tspan></text>
+    <text x="88" y="143" class="selector">Index = 3</text>
+    <text x="248" y="143" class="selector">TI = 0 (GDT)</text>
+    <text x="408" y="143" class="selector">RPL = 0</text>
+    <text x="320" y="189" class="num selector">0x18 &gt;&gt; 3 = 3</text>
+  </g>
+  <g aria-label="Offset">
+    <text x="635" y="101">Offset in bytes</text>
+    <text x="635" y="139" class="num offset value">160 = 0xa0</text>
+  </g>
+
+  <g aria-label="Locations in memory">
+    <text x="65" y="263">GDT base</text>
+    <text x="65" y="285" class="num selector">0x903</text>
+    <text x="65" y="380">Video entry</text>
+    <text x="65" y="402" class="num selector">0x91b</text>
+    <path d="M121 268h27m-7-6 7 6-7 6M121 385h27m-7-6 7 6-7 6"
+          fill="none" stroke="#265fba" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g aria-label="Global Descriptor Table">
+    <text x="191" y="236">Index</text>
+    <text x="289" y="236">Descriptor</text>
+    <text x="415" y="236">Segment base</text>
+    <text x="191" y="275" class="num">0</text>
+    <text x="289" y="275">Reserved</text>
+    <text x="415" y="275">—</text>
+    <text x="191" y="314" class="num">1</text>
+    <text x="289" y="314">Code</text>
+    <text x="415" y="314" class="num">0x0</text>
+    <text x="191" y="353" class="num">2</text>
+    <text x="289" y="353">Data</text>
+    <text x="415" y="353" class="num">0x0</text>
+    <text x="191" y="392" class="num selector">3</text>
+    <text x="289" y="392" class="num selector">VIDEO_DESC</text>
+    <text x="415" y="392" class="num selector">0xb8000</text>
+  </g>
+  <g aria-label="Linear address">
+    <text x="635" y="324">Linear address</text>
+    <text x="635" y="356" class="num"><tspan class="selector">0xb8000</tspan> + <tspan class="offset">0xa0</tspan></text>
+    <text x="635" y="390" class="num value">0xb80a0</text>
+  </g>
+</svg>
